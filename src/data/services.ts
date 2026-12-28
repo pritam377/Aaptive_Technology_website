@@ -461,14 +461,6 @@ export const SERVICES: ServiceData[] = [
   },
 ];
 
-export const ENTERPRISE_PARTNERS = [
-  'Mahindra',
-  'Tata Motors',
-  'Toyota',
-  'Boeing',
-  'L&T Heavy',
-];
-
 export const METHODOLOGY_STEPS = [
   {
     phase: '01. Assess & Architect',

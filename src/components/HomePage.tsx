@@ -7,7 +7,6 @@ import {
 } from 'lucide-react';
 import {
   BENCHMARKS,
-  ENTERPRISE_PARTNERS,
   METHODOLOGY_STEPS,
   SERVICES,
 } from '../data/services';
@@ -256,25 +255,6 @@ export function HomePage({ preselectedService, onNavigate }: HomePageProps) {
                 ))}
               </div>
             </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Enterprise Trust Strip */}
-      <section className="bg-light-surface-container-low border-b border-light-outline-variant">
-        <div className="max-w-7xl mx-auto px-4 md:px-6 py-6 md:py-7 flex flex-col md:flex-row items-start md:items-center justify-between gap-4 md:gap-8">
-          <p className="text-[12px] md:text-[13px] font-medium text-light-on-surface-variant shrink-0">
-            Trusted by OEM &amp; Tier-1 manufacturing teams
-          </p>
-          <div className="flex flex-wrap items-center gap-x-8 gap-y-2.5">
-            {ENTERPRISE_PARTNERS.map((partner) => (
-              <span
-                key={partner}
-                className="font-display text-[18px] md:text-[20px] font-semibold tracking-[-0.015em] text-light-on-surface"
-              >
-                {partner}
-              </span>
-            ))}
           </div>
         </div>
       </section>
