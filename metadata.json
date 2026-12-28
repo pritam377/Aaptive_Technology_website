@@ -1,0 +1,6 @@
+{
+  "name": "Aaptive Technologies",
+  "description": "Engineering precision meets industrial intelligence across CAD, CAE, PLM, IoT, MES, and Industrial AI digital thread services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-navy: #0B1426;
+  --color-brand-blue: #316BFF;
+  --color-brand-stone: #F3F2EE;
+  --color-accent: #316BFF;
+  --color-success: #137333;
+  --color-warning: #B06000;
+
+  --color-light-primary: #0B1426;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #131B2E;
+  --color-light-on-primary-container: #DAE2FC;
+  --color-light-secondary: #004EDC;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #DCE1FF;
+  --color-light-on-secondary-container: #00164D;
+  --color-light-tertiary: #594227;
+  --color-light-error: #BA1A1A;
+
+  --color-light-background: #F8F9FF;
+  --color-light-on-background: #171C23;
+  --color-light-surface: #F8F9FF;
+  --color-light-surface-dim: #D6DAE4;
+  --color-light-surface-bright: #FFFFFF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F0F4FE;
+  --color-light-surface-container: #EAEEF8;
+  --color-light-surface-container-high: #E4E8F2;
+  --color-light-surface-container-highest: #DEE2EC;
+  --color-light-on-surface: #171C23;
+  --color-light-surface-variant: #E2E2E9;
+  --color-light-on-surface-variant: #45464C;
+  --color-light-outline: #76777D;
+  --color-light-outline-variant: #C6C6CD;
+  --color-dark-outline-variant: #45464C;
+
+  --font-display: "Wix Madefor Display", sans-serif;
+  --font-headline: "Wix Madefor Display", sans-serif;
+  --font-title: "Instrument Sans", sans-serif;
+  --font-body: "Instrument Sans", sans-serif;
+  --font-label: "Instrument Sans", sans-serif;
+  --font-mono: "Spline Sans Mono", monospace;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 64px;
+  --spacing-section-lg: 96px;
+  --spacing-page-margin: 24px;
+  --spacing-page-margin-mobile: 16px;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-body);
+    color: var(--color-light-on-surface);
+    background-color: var(--color-light-surface);
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  button,
+  a {
+    cursor: pointer;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
