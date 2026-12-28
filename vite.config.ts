@@ -14,7 +14,7 @@ export default defineConfig(() => {
       // in production builds. Do not remove.
       {
         name: 'copy-unbundled-src-assets',
-        apply: 'build' as const,
+        apply: 'build',
         closeBundle(error?: Error): void {
           if (error) {
             return;
@@ -46,6 +46,5 @@ export default defineConfig(() => {
       // Disable file watching when DISABLE_HMR is true to save CPU during agent edits.
       watch: process.env.DISABLE_HMR === 'true' ? null : {},
     },
-    base: "/Aaptive_Technology_website",
   };
 });
