@@ -6,7 +6,6 @@ import {
   Mail,
 } from 'lucide-react';
 import {
-  BENCHMARKS,
   METHODOLOGY_STEPS,
   SERVICES,
 } from '../data/services';
@@ -360,28 +359,6 @@ export function HomePage({ preselectedService, onNavigate }: HomePageProps) {
               </article>
             ))}
           </div>
-        </div>
-      </section>
-
-      {/* Measured Benchmarks Band */}
-      <section id="benchmarks" className="bg-light-primary text-light-on-primary">
-        <div className="max-w-7xl mx-auto px-4 md:px-6 py-12 md:py-16 grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-10">
-          {BENCHMARKS.map((stat) => (
-            <div
-              key={stat.title}
-              className="flex flex-col gap-2 border-t border-dark-outline-variant pt-5"
-            >
-              <span className="font-display text-[36px] leading-[42px] md:text-[44px] md:leading-[50px] font-bold tracking-[-0.02em] text-white tabular-nums">
-                {stat.value}
-              </span>
-              <h3 className="text-[16px] leading-[22px] font-semibold text-white">
-                {stat.title}
-              </h3>
-              <p className="text-[14px] md:text-[15px] leading-[22px] text-light-on-primary-container">
-                {stat.description}
-              </p>
-            </div>
-          ))}
         </div>
       </section>
 

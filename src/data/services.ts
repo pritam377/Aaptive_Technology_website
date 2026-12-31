@@ -479,23 +479,3 @@ export const METHODOLOGY_STEPS = [
   },
 ];
 
-export const BENCHMARKS = [
-  {
-    value: '68%',
-    title: 'Faster Pre-Rig Validation',
-    description:
-      'Average reduction in physical prototype iterations across automotive and heavy machinery programs.',
-  },
-  {
-    value: '0.02 mm',
-    title: 'Adaptive Mesh Precision',
-    description:
-      'Automated local mesh refinement preserves stress concentration accuracy at critical load paths.',
-  },
-  {
-    value: '4.2x',
-    title: 'Solver Throughput',
-    description:
-      'Parallelized cloud COMSOL and FEA execution compared to single-node engineering workstations.',
-  },
-];
